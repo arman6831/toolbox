@@ -1,0 +1,7 @@
+# در پوشه پروژه
+git init
+git add .
+git commit -m "اولین کامیت - جعبه‌ابزار آفلاین"
+git branch -M main
+git remote add origin https://github.com/USERNAME_SHOMA/toolbox.git
+git push -u origin main
